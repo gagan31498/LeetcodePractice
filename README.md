@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/gagan31498/LeetcodePractice/tree/master/0115-distinct-subsequences) |
+| [1844-replace-all-digits-with-characters](https://github.com/gagan31498/LeetcodePractice/tree/master/1844-replace-all-digits-with-characters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/gagan31498/LeetcodePractice/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Segment Tree
 |  |
